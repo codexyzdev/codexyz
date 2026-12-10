@@ -108,14 +108,16 @@
 /* ===== SCROLL REVEAL ===== */
 [data-reveal] {
   opacity: 0;
-  transform: translateY(20px);
-  transition: opacity 600ms ease-out, transform 600ms ease-out;
+  transform: var(--reveal-transform, translate3d(0, 24px, 0));
+  transition-property: opacity, transform;
+  transition-duration: var(--reveal-duration, 600ms);
+  transition-timing-function: ease-out;
   transition-delay: var(--reveal-delay, 0ms);
 }
 
 [data-reveal][data-visible="true"] {
   opacity: 1;
-  transform: translateY(0);
+  transform: none;
 }
 
 @media (prefers-reduced-motion: reduce) {

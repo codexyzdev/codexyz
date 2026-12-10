@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
-import { SITE } from "@/lib/constants";
+import { SITE, SOCIAL } from "@/lib/constants";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     canonical: SITE.URL,
   },
   description:
-    "Desarrollador web especializado en Next.js, React y Supabase. Creo aplicaciones rápidas, accesibles y mantenibles para empresas y emprendedores.",
+    "Desarrollador web full-stack especializado en Next.js, React, TypeScript y Firebase. Creo aplicaciones rápidas, accesibles y escalables para empresas y emprendedores.",
   keywords: [
     // Español
     "Alejandro Baez",
@@ -33,8 +33,9 @@ export const metadata: Metadata = {
     "Next.js",
     "React",
     "TypeScript",
-    "Supabase",
+    "Firebase",
     "Tailwind CSS",
+    "PWA",
     "aplicaciones web",
     "desarrollo web moderno",
     // English
@@ -60,7 +61,7 @@ export const metadata: Metadata = {
     type: "website",
     title: SITE.TITLE,
     description:
-      "Desarrollador web especializado en Next.js, React y Supabase. Creo aplicaciones rápidas, accesibles y mantenibles.",
+      "Desarrollador web full-stack especializado en Next.js, React, TypeScript y Firebase. Creo aplicaciones rápidas, accesibles y escalables.",
     url: SITE.URL,
     siteName: SITE.NAME,
     images: [
@@ -77,7 +78,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: SITE.TITLE,
     description:
-      "Desarrollador web especializado en Next.js, React y Supabase. Creo aplicaciones rápidas, accesibles y mantenibles.",
+      "Desarrollador web full-stack especializado en Next.js, React, TypeScript y Firebase. Creo aplicaciones rápidas, accesibles y escalables.",
     images: ["/logo.png"],
   },
   robots: {
@@ -112,16 +113,20 @@ const structuredData = {
   "@type": "Person",
   name: SITE.AUTHOR,
   url: SITE.URL,
-  jobTitle: "Web Developer",
-  description: "Desarrollador web especializado en Next.js, React y Supabase. Creo aplicaciones rápidas, accesibles y mantenibles.",
+  jobTitle: "Full-Stack Web Developer",
+  description:
+    "Desarrollador web full-stack especializado en Next.js, React, TypeScript y Firebase. Creo aplicaciones rápidas, accesibles y escalables.",
   image: `${SITE.URL}/logo.png`,
+  sameAs: [SOCIAL.GITHUB, SOCIAL.LINKEDIN],
   knowsAbout: [
     "Next.js",
     "React",
     "TypeScript",
     "JavaScript",
-    "Supabase",
+    "Firebase",
+    "Firestore",
     "Tailwind CSS",
+    "PWA",
     "Web Development",
     "Frontend Development",
     "Backend Development",
@@ -132,14 +137,17 @@ const structuredData = {
   },
 };
 
+const themeInitScript = `(function(){try{var t=localStorage.getItem("theme");var d=t==="dark"||(t!=="light"&&window.matchMedia("(prefers-color-scheme: dark)").matches);if(d)document.documentElement.classList.add("dark");var l=localStorage.getItem("lang");if(l==="en"||l==="es"){document.documentElement.lang=l;}}catch(e){}})();`;
+
 export default function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="es">
+    <html lang="es" suppressHydrationWarning>
       <head>
+        <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
@@ -153,7 +161,7 @@ export default function RootLayout({
           href="#main-content"
           className="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 focus:px-4 focus:py-2 focus:bg-primary focus:text-primary-foreground focus:rounded-md focus:outline-none focus:ring-2 focus:ring-ring"
         >
-          Skip to main content
+          Saltar al contenido principal
         </a>
 
         <main id="main-content">

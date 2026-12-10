@@ -11,7 +11,7 @@ export default function About({ lang, id }: AboutProps) {
   const t = texts[lang]
 
   return (
-    <section id={id} className="section-padding">
+    <section id={id} className="section-padding scroll-mt-16">
       <div className="max-w-3xl mx-auto px-6">
         <ScrollReveal>
           <p className="text-sm font-medium text-primary mb-4">

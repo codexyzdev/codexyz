@@ -96,7 +96,7 @@ export default function Contact({ lang, id }: ContactProps) {
   }, [lang, validateField])
 
   return (
-    <section id={id} className="section-padding">
+    <section id={id} className="section-padding scroll-mt-16">
       <div className="max-w-xl mx-auto px-6">
         <ScrollReveal>
           <p className="text-sm font-medium text-primary mb-4">

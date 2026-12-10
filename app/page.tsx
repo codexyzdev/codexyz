@@ -93,16 +93,6 @@ export default function Home() {
     window.dispatchEvent(new Event(PREF_EVENT))
   }
 
-  useEffect(() => {
-    const onKeyDown = (e: KeyboardEvent) => {
-      if (e.key === "Escape") {
-        setSelectedProject(null)
-      }
-    }
-    window.addEventListener("keydown", onKeyDown)
-    return () => window.removeEventListener("keydown", onKeyDown)
-  }, [])
-
   const scrollToProjects = () => {
     document.getElementById("proyectos")?.scrollIntoView({ behavior: "smooth" })
   }
@@ -118,8 +108,6 @@ export default function Home() {
         theme={theme}
         onToggleTheme={toggleTheme}
         onToggleLang={toggleLang}
-        onScrollToProjects={scrollToProjects}
-        onScrollToContact={scrollToContact}
       />
 
       <Hero

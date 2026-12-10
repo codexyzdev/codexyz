@@ -171,7 +171,7 @@ export const projects: ProjectItem[] = [
         "Cuadrícula visual de 100 sobres con layout responsivo y animaciones de celebración",
         "Sistema de partículas que vuelan desde el input hacia los sobres afectados con Framer Motion",
         "Panel de estadísticas con promedio por sobre, monto pendiente, eficiencia y días restantes",
-        "Historial de transiciones agrupando depósitos por mes con montos y sobres afectados",
+        "Historial de transacciones agrupando depósitos por mes con montos y sobres afectados",
         "Personalización de pareja con nombres y propósito del reto",
         "Google OAuth 2.0 con NextAuth.js v5 y Google Drive como backend para sincronización en la nube",
         "Doble persistencia: localStorage para offline + Google Drive para acceso desde cualquier dispositivo",
