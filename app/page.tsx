@@ -3,11 +3,12 @@ import { useEffect, useState, useSyncExternalStore } from "react"
 import Header from "@/components/Header"
 import Hero from "@/components/Hero"
 import About from "@/components/About"
+import Services from "@/components/Services"
 import Projects from "@/components/Projects"
 import ProjectModal from "@/components/ProjectModal"
 import Contact from "@/components/Contact"
 import Footer from "@/components/Footer"
-import type { ProjectItem } from "@/lib/projects"
+import { projects, type ProjectItem } from "@/lib/projects"
 import type { Lang } from "@/lib/texts"
 import { analytics } from "@/lib/analytics"
 
@@ -118,6 +119,8 @@ export default function Home() {
 
       <About lang={lang} id="sobre-mi" />
 
+      <Services lang={lang} id="servicios" />
+
       <Projects
         lang={lang}
         onOpen={(p) => {
@@ -133,8 +136,13 @@ export default function Home() {
 
       <ProjectModal
         project={selectedProject}
+        projects={projects}
         lang={lang}
         onClose={() => setSelectedProject(null)}
+        onSelectProject={(p) => {
+          analytics.projectClick(p.name)
+          setSelectedProject(p)
+        }}
       />
     </div>
   )

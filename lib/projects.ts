@@ -3,8 +3,13 @@ export type ProjectItem = {
   src: string
   srcMobile?: string
   href?: string
+  repoUrl?: string
   year?: number
   description?: {
+    en: string
+    es: string
+  }
+  impact?: {
     en: string
     es: string
   }
@@ -34,6 +39,10 @@ export const projects: ProjectItem[] = [
     role: {
       en: "Full-stack development",
       es: "Desarrollo full-stack"
+    },
+    impact: {
+      en: "Zero floating-point discrepancies across multi-currency balances (USD, VES, COP) with offline-ready PWA installation.",
+      es: "Cero errores de redondeo en balances multimoneda (USD, VES, COP) con instalación PWA lista para uso diario."
     },
     highlights: {
       en: [
@@ -71,6 +80,10 @@ export const projects: ProjectItem[] = [
     role: {
       en: "Full-stack development",
       es: "Desarrollo full-stack"
+    },
+    impact: {
+      en: "Automated credit installment tracking, PDF contracts, and WhatsApp collection reminders with full tenant data isolation.",
+      es: "Automatización de cuotas, contratos en PDF y recordatorios de cobranza por WhatsApp con aislamiento total por tienda."
     },
     highlights: {
       en: [
@@ -113,6 +126,10 @@ export const projects: ProjectItem[] = [
       en: "Full-stack development",
       es: "Desarrollo full-stack"
     },
+    impact: {
+      en: "Works 100% offline with millisecond-accurate timing and zero external audio assets thanks to Web Audio synthesis.",
+      es: "Funciona 100% sin conexión con precisión de milisegundos y sin archivos de audio externos gracias a síntesis Web Audio."
+    },
     highlights: {
       en: [
         "High-precision timer with requestAnimationFrame and epoch calculation (Date.now())",
@@ -154,6 +171,10 @@ export const projects: ProjectItem[] = [
     role: {
       en: "Full-stack development",
       es: "Desarrollo full-stack"
+    },
+    impact: {
+      en: "Zero-cost cloud sync using Google Drive as backend combined with instant offline localStorage persistence.",
+      es: "Sincronización en la nube sin costo de servidor usando Google Drive como backend junto a persistencia offline instantánea."
     },
     highlights: {
       en: [

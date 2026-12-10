@@ -13,7 +13,7 @@ type HeaderProps = {
   onToggleLang: () => void
 }
 
-const SECTION_IDS = ["sobre-mi", "proyectos", "contacto"] as const
+const SECTION_IDS = ["sobre-mi", "servicios", "proyectos", "contacto"] as const
 type SectionId = (typeof SECTION_IDS)[number]
 
 export default function Header({
@@ -29,6 +29,7 @@ export default function Header({
 
   const navItems: { id: SectionId; label: string }[] = [
     { id: "sobre-mi", label: t.aboutMe },
+    { id: "servicios", label: t.services },
     { id: "proyectos", label: t.projects },
     { id: "contacto", label: t.contact },
   ]

@@ -1,36 +1,43 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Codexyz.dev — Portafolio de Alejandro Baez
 
-## Getting Started
+Portafolio personal construido con **Next.js 16**, **React 19**, **TypeScript** y **Tailwind CSS 4**.
 
-First, run the development server:
+- Sitio en producción: [codexyz.dev](https://codexyz.dev)
+
+## Características
+
+- **Bilingüe (ES / EN)** con detección automática del navegador y persistencia en `localStorage`.
+- **Modo claro / oscuro** sin destello inicial (FOUC) y respetando `prefers-color-scheme`.
+- **Accesibilidad y animaciones**: `prefers-reduced-motion`, foco atrapado en modales/menús, navegación por teclado (`Escape`, `←`, `→`) y enlace *Saltar al contenido principal*.
+- **Formulario de contacto real** mediante Route Handler (`/api/contact`) con validación en servidor, honeypot anti-spam, rate limiting por IP e integración con [Resend](https://resend.com).
+- **SEO completo**: metadatos OpenGraph/Twitter, JSON-LD (`Person`), `sitemap.xml`, `robots.txt` y cabeceras de seguridad en `next.config.ts`.
+
+## Desarrollo local
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
+# Instalar dependencias
+pnpm install
+
+# Copiar variables de entorno (opcional para probar el envío de correo)
+cp .env.example .env.local
+
+# Iniciar servidor de desarrollo
 pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Variables de entorno
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Ver [.env.example](./.env.example):
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- `RESEND_API_KEY`: API key de Resend para enviar mensajes desde `/api/contact`.
+- `CONTACT_FROM_EMAIL` *(opcional)*: remitente verificado en Resend.
+- `CONTACT_TO_EMAIL` *(opcional)*: correo destino (por defecto usa `CONTACT.EMAIL` en `lib/constants.ts`).
 
-## Learn More
+## Scripts
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+pnpm dev    # Servidor de desarrollo
+pnpm lint   # ESLint
+pnpm build  # Build de producción
+pnpm start  # Servidor de producción
+```

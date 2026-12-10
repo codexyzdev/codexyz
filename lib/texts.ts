@@ -13,6 +13,11 @@ export const texts = {
       "I build custom web applications that help businesses and entrepreneurs scale.",
     aboutDetail:
       "I turn your vision into digital products: robust, secure platforms designed to deliver the best user experience. I handle the technology and development so you can focus on growing your business.",
+    services: "Services",
+    servicesTitle: "What I can build for you",
+    servicesDesc:
+      "From MVPs to production-ready platforms, focused on speed, reliability, and clean architecture.",
+    stackTitle: "Core stack",
     projects: "Projects",
     projectsDesc: "Web apps, custom platforms, and technical experiments.",
     contact: "Contact",
@@ -62,6 +67,11 @@ export const texts = {
       "Desarrollo aplicaciones web a medida que ayudan a empresas y emprendedores a escalar su negocio.",
     aboutDetail:
       "Transformo tus ideas en productos digitales: plataformas robustas, seguras y diseñadas para ofrecer la mejor experiencia a tus usuarios. Yo me encargo de la tecnología y el desarrollo para que te enfoques en hacer crecer tu negocio.",
+    services: "Servicios",
+    servicesTitle: "Cómo puedo ayudarte",
+    servicesDesc:
+      "Desde MVPs hasta plataformas en producción, con foco en velocidad, confiabilidad y arquitectura limpia.",
+    stackTitle: "Stack principal",
     projects: "Proyectos",
     projectsDesc: "Aplicaciones web, plataformas a medida y desarrollo experimental.",
     contact: "Contacto",
