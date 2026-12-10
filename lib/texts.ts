@@ -22,12 +22,24 @@ export const texts = {
     name: "Name",
     email: "Email",
     message: "Message",
-    sendGmail: "Send an email",
+    sendGmail: "Send message",
+    sending: "Sending...",
+    contactSuccessTitle: "Message sent!",
+    contactSuccessDesc:
+      "Thanks for reaching out. I'll reply to your email as soon as possible.",
+    contactSendAnother: "Send another message",
+    contactErrorGeneric:
+      "Could not send the message right now. Please try again or contact me directly via Email or WhatsApp.",
+    contactErrorRateLimit:
+      "Too many messages sent recently. Please wait a few minutes and try again.",
+    contactErrorNotConfigured:
+      "Direct email delivery isn't configured yet. You can reach me right away via Email or WhatsApp below.",
     langToggle: "ES / EN",
     // Form validation
     required: "This field is required",
     invalidEmail: "Please enter a valid email address",
     messageTooShort: "Message must be at least 10 characters",
+    messageTooLong: "Message must be under 2000 characters",
     characterCount: "characters",
     // Accessibility
     skipToContent: "Skip to main content",
@@ -59,12 +71,24 @@ export const texts = {
     name: "Nombre",
     email: "Email",
     message: "Mensaje",
-    sendGmail: "Enviar correo directo",
+    sendGmail: "Enviar mensaje",
+    sending: "Enviando...",
+    contactSuccessTitle: "¡Mensaje enviado!",
+    contactSuccessDesc:
+      "Gracias por escribir. Te responderé a tu correo lo antes posible.",
+    contactSendAnother: "Enviar otro mensaje",
+    contactErrorGeneric:
+      "No se pudo enviar el mensaje en este momento. Intenta de nuevo o escríbeme directo por Email o WhatsApp.",
+    contactErrorRateLimit:
+      "Enviaste demasiados mensajes recientemente. Espera unos minutos e intenta de nuevo.",
+    contactErrorNotConfigured:
+      "El envío directo aún no está configurado en el servidor. Puedes escribirme de inmediato por Email o WhatsApp abajo.",
     langToggle: "ES / EN",
     // Form validation
     required: "Este campo es obligatorio",
     invalidEmail: "Por favor ingresa un email válido",
     messageTooShort: "El mensaje debe tener al menos 10 caracteres",
+    messageTooLong: "El mensaje no puede superar los 2000 caracteres",
     characterCount: "caracteres",
     // Accessibility
     skipToContent: "Saltar al contenido principal",
