@@ -117,6 +117,7 @@ export const projects: ProjectItem[] = [
     name: "Chess Clock",
     src: "/chess-clock-mobile.png",
     href: "https://chess-clock-by-codexyzdev.vercel.app/",
+    repoUrl: "https://github.com/codexyzdev/chess-clock-by-codexyzdev",
     year: 2024,
     description: {
       en: "Two-player chess clock PWA with touch interface, offline mode, and complete end-to-end design. Players sit face-to-face with inverted panels.",
@@ -163,6 +164,7 @@ export const projects: ProjectItem[] = [
     src: "/ahorro-compartido-2026-desktop.png",
     srcMobile: "/ahorro-compartido-2026-mobile.png",
     href: "https://ahorro-compartido-2026.vercel.app/",
+    repoUrl: "https://github.com/codexyzdev/Ahorro-Compartido-2026",
     year: 2025,
     description: {
       en: "Fullstack web app for couples to follow the '100 Envelopes Challenge', accumulating $5,050 in a year with modern design, fluid animations and cloud sync.",
